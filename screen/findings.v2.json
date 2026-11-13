@@ -1,0 +1,372 @@
+{
+  "schema_version": "2.0",
+  "paper_id": "10.1186--s12877-024-05140-9",
+  "run_id": "r_rng_28165c89ec8b5cc8",
+  "paper_metadata": {
+    "authors": "Zahra Mirchi, Mohammad Taghi Kheirkhah, Reza Khosrowabadi, Javad Salehi Fadardi, Mojdeh Ramezani",
+    "journal": "BMC Geriatrics",
+    "year": 2024,
+    "doi": "10.1186/s12877-024-05140-9",
+    "journal_normalized": "BMC Geriatrics",
+    "authors_list": [
+      {
+        "given": "Zahra",
+        "family": "Mirchi",
+        "full": "Zahra Mirchi"
+      },
+      {
+        "given": "Mohammad Taghi",
+        "family": "Kheirkhah",
+        "full": "Mohammad Taghi Kheirkhah"
+      },
+      {
+        "given": "Reza",
+        "family": "Khosrowabadi",
+        "full": "Reza Khosrowabadi"
+      },
+      {
+        "given": "Javad Salehi",
+        "family": "Fadardi",
+        "full": "Javad Salehi Fadardi"
+      },
+      {
+        "given": "Mojdeh",
+        "family": "Ramezani",
+        "full": "Mojdeh Ramezani"
+      }
+    ],
+    "metadata_status": "offline"
+  },
+  "findings": [
+    {
+      "slug": "rng_s_12877_2024_5140_moesm1_e_data_r_mt_0",
+      "producer": "rng_track",
+      "technique": "no_tool_exists",
+      "computed_by": "deterministic_track",
+      "title": "12877_2024_5140_MOESM1_ESM.xlsx sheet DATA, column 'age': 30 values reproduce R set.seed(…",
+      "description": "12877_2024_5140_MOESM1_ESM.xlsx sheet DATA, column 'age': 30 values in 1 block(s) equal, point for point, in the order the values are stored, an affine image of the draws a R generator emits after set.seed(0) (largest residual 5.4e-02 of the value range; a chance match this close is expected about 10^-12 times across the whole search). An innocent explanation exists when the figure shows simulated or illustrative data: check whether the paper says so before reading it as measured data.",
+      "location": "12877_2024_5140_MOESM1_ESM.xlsx sheet DATA, column 'age', cells C42:C78",
+      "outcome": "problem",
+      "provisional_severity": 3,
+      "severity_is_provisional": true,
+      "impossible": false,
+      "quarantined": true,
+      "quarantine_reason": "rngdetect: a new deterministic detector. A match shows that these values equal the output of a seeded random-number generator; it does not show that the paper presents them as measured data (simulation and illustration figures are legitimate). Synthetic benchmark 18/18, but precision on real papers is not yet measured, so read the figure and its caption before treating this as evidence.",
+      "inputs": {
+        "file": "12877_2024_5140_MOESM1_ESM.xlsx",
+        "page": null,
+        "generator": "r_mt:normal:even",
+        "seed": 0,
+        "stream_position": 40,
+        "n_values": 30,
+        "n_blocks": 1,
+        "match_kind": "ordered",
+        "tier": 1,
+        "excess_bits": 41.1,
+        "log10_chance": -12.4,
+        "sheet": "DATA",
+        "column": "age",
+        "cells": [
+          "C42:C78"
+        ],
+        "cells_exact": true
+      },
+      "reported": {
+        "observed_first_values": [
+          77.0,
+          71.0,
+          66.0,
+          65.0,
+          65.0,
+          65.0,
+          65.0,
+          74.0,
+          73.0,
+          68.0,
+          70.0,
+          66.0,
+          80.0,
+          65.0,
+          68.0,
+          70.0,
+          71.0,
+          68.0,
+          65.0,
+          65.0
+        ],
+        "units": "source coordinates"
+      },
+      "computed": {
+        "generated_first_values": [
+          76.853183,
+          71.217439,
+          66.446138,
+          64.660734,
+          63.085911,
+          63.561285,
+          61.215996,
+          74.022188,
+          72.494618,
+          67.507493,
+          69.830537,
+          66.804299,
+          80.070652,
+          64.833523,
+          68.319325,
+          69.755234,
+          71.488113,
+          67.765023,
+          58.108419,
+          62.629067
+        ],
+        "blocks": [
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "r_mt:normal:even",
+            "seed": 0,
+            "offset": 40,
+            "n": 30,
+            "obs_start": 40,
+            "obs_end": 77,
+            "axis": "column",
+            "family": "age",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 0.05361990983606878,
+            "excess_bits": 41.136630858108234,
+            "log10_chance": -12.383359808847116,
+            "loc": null,
+            "scale": null,
+            "a": 68.57766692131398,
+            "b": 4.7076067845771705,
+            "max_abs_resid": 0.8042986475410316,
+            "tolerance": 0.5000000005,
+            "kit_block": "F1B1",
+            "clipped_indices": [
+              44,
+              45,
+              46,
+              58,
+              59,
+              62,
+              66
+            ],
+            "replay_params": {
+              "a": 68.45082896462407,
+              "b": 4.803819604692828,
+              "decimals": null,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 1,
+              "misses_printed_precision_by_steps": 1.28243411861988
+            }
+          }
+        ],
+        "n_blocks_not_listed": 0,
+        "replay": "# ---- r_mt, seed 0: 1 matched block(s) ----\nset.seed(0)\n# stream position 40: sheet DATA age axis column [family] obs[40:77] (source coordinate units; tier 1, n=30, max|resid|=8.04e-01)\nrnorm(30, 68.5777, 4.70761)\n",
+        "replay_kit": {
+          "dir": "forensic_review_rng/replay",
+          "blocks": [
+            "F1B1"
+          ],
+          "all_reproduced": false,
+          "python": null,
+          "r": "48 of 58 claimed values reproduced in R (10 more within one unit of the last printed digit).",
+          "octave": null,
+          "not_replayable": []
+        }
+      },
+      "anchors": [
+        {
+          "kind": "table_cell",
+          "file": "supplementary/12877_2024_5140_MOESM1_ESM.xlsx",
+          "cells": [
+            "C42:C78"
+          ],
+          "label": "age",
+          "approximate": false,
+          "sheet": "DATA"
+        }
+      ],
+      "notes": "Reproduce with: rngdetect screen '12877_2024_5140_MOESM1_ESM.xlsx' (rngdetect 0.1.0, code 3f0d7aa1d74ca016). The replay in `computed.replay` regenerates the matched values; `computed.blocks` lists every matched block. Matched cells are listed per block in `anchors` (file supplementary/12877_2024_5140_MOESM1_ESM.xlsx, sheet 'DATA').",
+      "reproduction_kind": "no_command_applies",
+      "finding_id": "f_ac873e5fd7f51b6b",
+      "finding_id_hasher": "1",
+      "severity": 3
+    },
+    {
+      "slug": "rng_s_12877_2024_5140_moesm1_e_demographic_diff_r_mt_0",
+      "producer": "rng_track",
+      "technique": "no_tool_exists",
+      "computed_by": "deterministic_track",
+      "title": "12877_2024_5140_MOESM1_ESM.xlsx sheet Demographic differences, column 'age': 30 values re…",
+      "description": "12877_2024_5140_MOESM1_ESM.xlsx sheet Demographic differences, column 'age': 30 values in 1 block(s) equal, point for point, in the order the values are stored, an affine image of the draws a R generator emits after set.seed(0) (largest residual 5.4e-02 of the value range; a chance match this close is expected about 10^-12 times across the whole search). An innocent explanation exists when the figure shows simulated or illustrative data: check whether the paper says so before reading it as measured data.",
+      "location": "12877_2024_5140_MOESM1_ESM.xlsx sheet Demographic differences, column 'age', cells B42:B78",
+      "outcome": "problem",
+      "provisional_severity": 3,
+      "severity_is_provisional": true,
+      "impossible": false,
+      "quarantined": true,
+      "quarantine_reason": "rngdetect: a new deterministic detector. A match shows that these values equal the output of a seeded random-number generator; it does not show that the paper presents them as measured data (simulation and illustration figures are legitimate). Synthetic benchmark 18/18, but precision on real papers is not yet measured, so read the figure and its caption before treating this as evidence.",
+      "inputs": {
+        "file": "12877_2024_5140_MOESM1_ESM.xlsx",
+        "page": null,
+        "generator": "r_mt:normal:even",
+        "seed": 0,
+        "stream_position": 40,
+        "n_values": 30,
+        "n_blocks": 1,
+        "match_kind": "ordered",
+        "tier": 1,
+        "excess_bits": 41.1,
+        "log10_chance": -12.4,
+        "sheet": "Demographic differences",
+        "column": "age",
+        "cells": [
+          "B42:B78"
+        ],
+        "cells_exact": true
+      },
+      "reported": {
+        "observed_first_values": [
+          77.0,
+          71.0,
+          66.0,
+          65.0,
+          65.0,
+          65.0,
+          65.0,
+          74.0,
+          73.0,
+          68.0,
+          70.0,
+          66.0,
+          80.0,
+          65.0,
+          68.0,
+          70.0,
+          71.0,
+          68.0,
+          65.0,
+          65.0
+        ],
+        "units": "source coordinates"
+      },
+      "computed": {
+        "generated_first_values": [
+          76.853183,
+          71.217439,
+          66.446138,
+          64.660734,
+          63.085911,
+          63.561285,
+          61.215996,
+          74.022188,
+          72.494618,
+          67.507493,
+          69.830537,
+          66.804299,
+          80.070652,
+          64.833523,
+          68.319325,
+          69.755234,
+          71.488113,
+          67.765023,
+          58.108419,
+          62.629067
+        ],
+        "blocks": [
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "r_mt:normal:even",
+            "seed": 0,
+            "offset": 40,
+            "n": 30,
+            "obs_start": 40,
+            "obs_end": 77,
+            "axis": "column",
+            "family": "age",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 0.05361990983606878,
+            "excess_bits": 41.136630858108234,
+            "log10_chance": -12.383359808847116,
+            "loc": null,
+            "scale": null,
+            "a": 68.57766692131398,
+            "b": 4.7076067845771705,
+            "max_abs_resid": 0.8042986475410316,
+            "tolerance": 0.5000000005,
+            "kit_block": "F2B1",
+            "clipped_indices": [
+              44,
+              45,
+              46,
+              58,
+              59,
+              62,
+              66
+            ],
+            "replay_params": {
+              "a": 68.45082896462407,
+              "b": 4.803819604692828,
+              "decimals": null,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 1,
+              "misses_printed_precision_by_steps": 1.28243411861988
+            }
+          }
+        ],
+        "n_blocks_not_listed": 0,
+        "replay": "# ---- r_mt, seed 0: 1 matched block(s) ----\nset.seed(0)\n# stream position 40: sheet Demographic differences age axis column [family] obs[40:77] (source coordinate units; tier 1, n=30, max|resid|=8.04e-01)\nrnorm(30, 68.5777, 4.70761)\n",
+        "replay_kit": {
+          "dir": "forensic_review_rng/replay",
+          "blocks": [
+            "F2B1"
+          ],
+          "all_reproduced": false,
+          "python": null,
+          "r": "48 of 58 claimed values reproduced in R (10 more within one unit of the last printed digit).",
+          "octave": null,
+          "not_replayable": []
+        }
+      },
+      "anchors": [
+        {
+          "kind": "table_cell",
+          "file": "supplementary/12877_2024_5140_MOESM1_ESM.xlsx",
+          "cells": [
+            "B42:B78"
+          ],
+          "label": "age",
+          "approximate": false,
+          "sheet": "Demographic differences"
+        }
+      ],
+      "notes": "Reproduce with: rngdetect screen '12877_2024_5140_MOESM1_ESM.xlsx' (rngdetect 0.1.0, code 3f0d7aa1d74ca016). The replay in `computed.replay` regenerates the matched values; `computed.blocks` lists every matched block. Matched cells are listed per block in `anchors` (file supplementary/12877_2024_5140_MOESM1_ESM.xlsx, sheet 'Demographic differences').",
+      "reproduction_kind": "no_command_applies",
+      "finding_id": "f_87cb70d12b792f05",
+      "finding_id_hasher": "1",
+      "severity": 3
+    }
+  ],
+  "channels": {
+    "rng_track": {
+      "state": "ran",
+      "detail": "rngdetect 0.1.0 screened the article XML and 1 supplementary spreadsheet(s). 10.1186--s12877-024-05140-9.xml: 4 table(s) with cells, 14 numeric column(s)/row(s) of 8 or more values searched; 12877_2024_5140_MOESM1_ESM.xlsx: 231 numeric column(s)/row(s) searched"
+    }
+  },
+  "adjudication": {
+    "ran": false
+  },
+  "provenance": {
+    "pipeline_version": "rngdetect 0.1.0 (code 3f0d7aa1d74ca016)",
+    "analysed_at": "2026-11-13T08:26:41+00:00",
+    "analysed_at_source": "recorded",
+    "backend": "rngdetect"
+  },
+  "paper_title": "Development of a real-world simulated instrument for evaluating visuospatial working memory: a preliminary psychometric study on older adults"
+}
