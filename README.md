@@ -106,7 +106,7 @@ Each age value occupies one block of consecutive ranks:
 ## Technical notes
 
 - R's `rnorm` (inversion) uses two uniforms of the Mersenne Twister for each normal; `replay.py` reimplements R's seed scrambling, `unif_rand` and `qnorm` and checks the first three draws against R's printed values. The screen's label for this stream is `r_mt:normal:even`, seed 0, stream positions 40-76 (the first 40 rows are not part of its fit).
-- The share 10^-64.6 is the product of the factorials of the counts of each age value divided by 77!. The screen's index holds 26,489 generator-seed streams (`screen/run_meta.json`), which moves the exponent by about 4.
+- The share 10^-64.6 is the product of the factorials of the counts of each age value divided by 77!. The screen's index holds 26,489 generator-seed streams (the screen's run record), which moves the exponent by about 4.
 - The screen's own replay kit (`rngdetect_replay_kit/`) uses the affine map and reproduces 48 of 58 claimed cells in R; the other 10 are within one unit of the last printed digit, so the kit's `replay.R` exits non-zero. The rank recipe above reproduces every cell.
 
 ## Status
@@ -156,7 +156,7 @@ cover the rest of the reproduction.
 | `compare.csv` | draw, rank, published, generated and diff for every healthy row |
 | `checks.py` | ages against Table 2, recomputation of Tables 2-4 entries, the set of ages, the two sheets (numpy, scipy) |
 | `extra_checks.py` | the affine fit and the stream-position scan (imports `replay.py`) |
-| `screen/` | the original screen's `run_meta.json` and `findings.v2.json`, and a screen of the other numeric columns |
+| `screen/` | the original screen's `findings.v2.json`, and a screen of the other numeric columns |
 | `requirements.txt` | `numpy`, `scipy` |
 | `sources/` | the workbook (not committed) |
 | `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, `replay.R`, and the `compare.csv` they write |
